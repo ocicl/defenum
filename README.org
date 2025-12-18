@@ -1,0 +1,9 @@
+* defenum
+
+Macro for defining enumeration types in Common Lisp.
+
+|---------+----------------------------------------------|
+| source  | git:http://git.code.sf.net/p/defenum/code    |
+| commit  | 2337274                                      |
+| systems | defenum                                      |
+|---------+----------------------------------------------|
