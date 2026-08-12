@@ -7,4 +7,4 @@ Macro for defining enumeration types in Common Lisp.
 | commit  | 2337274                                      |
 | systems | defenum                                      |
 |---------+----------------------------------------------|
- 
+  
